@@ -1,0 +1,10 @@
+{
+  "name": "follenshaid-backend",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "env": {
+    "NODE_ENV": "production",
+    "PORT": "3001"
+  }
+}
